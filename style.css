@@ -1,118 +1,42 @@
 body {
-    background-color: #fce7f3;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    display: flex;
-    justify-content: center;
-    padding: 30px 15px;
-    margin: 0;
-}
-
-.container {
-    background-color: #ffffff;
-    width: 100%;
-    max-width: 450px;
-    padding: 30px 25px;
-    border-radius: 16px;
-    border-top: 6px solid #db2777;
-    box-shadow: 0 4px 15px rgba(219, 39, 119, 0.12);
+    font-family: Arial, sans-serif;
+    background: #ffe6f0; /* พื้นหลังสีชมพูอ่อนพาสเทล */
+    text-align: center;
 }
 
 h1 {
-    color: #db2777;
-    text-align: center;
-    font-size: 22px;
-    margin-top: 0;
-    margin-bottom: 25px;
-    line-height: 1.4;
+    color: #c2185b; /* หัวข้อสีชมพูเข้ม/บานเย็น */
 }
 
-.form-group {
-    margin-bottom: 18px;
+form {
+    background: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(216, 27, 96, 0.2); /* เงาสีชมพูจางๆ ให้ดูละมุนขึ้น */
 }
 
-label {
-    display: block;
-    font-weight: bold;
-    color: #333333;
-    margin-bottom: 8px;
-    font-size: 14px;
-}
-
-input[type="text"],
-input[type="number"],
-input[type="tel"],
-input[type="email"],
-select {
-    width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #f9a8d4;
-    border-radius: 8px;
-    box-sizing: border-box;
-    font-size: 14px;
-    background-color: #fdf2f8;
-    color: #333333;
-}
-
-input:focus,
-select:focus {
-    outline: none;
-    border-color: #db2777;
-    background-color: #ffffff;
-}
-
-.unit {
-    display: block;
-    margin-top: 4px;
-    font-size: 14px;
-    color: #333333;
-}
-
-.gender-group {
-    margin-bottom: 18px;
-    font-size: 14px;
-    color: #333333;
-}
-
-.gender-group label {
-    display: inline;
-    margin-right: 10px;
-}
-
-.gender-group input[type="radio"] {
-    margin-right: 4px;
-    margin-left: 6px;
-    accent-color: #db2777;
-}
-
-.btn-group {
-    margin-top: 25px;
-    display: flex;
-    gap: 10px;
+input, select {
+    padding: 8px;
+    margin: 8px;
+    border: 1px solid #f48fb1; /* ขอบช่องกรอกข้อมูลสีชมพูอ่อน */
+    border-radius: 5px;
 }
 
 button {
+    background: #ec407a; /* ปุ่มสีชมพูสดใส */
+    color: white;
     padding: 10px 20px;
     border: none;
-    border-radius: 8px;
-    font-size: 14px;
-    font-weight: bold;
+    border-radius: 5px;
     cursor: pointer;
 }
 
-button[type="submit"] {
-    background-color: #db2777;
-    color: #ffffff;
+button:hover {
+    background: #ad1457; /* สีชมพูเข้มขึ้นเมื่อเอาเมาส์ไปชี้ */
 }
 
-button[type="submit"]:hover {
-    background-color: #be185d;
-}
-
-button[type="reset"] {
-    background-color: #fce7f3;
-    color: #831843;
-}
-
-button[type="reset"]:hover {
-    background-color: #fbcfe8;
+.cancel {
+    background: #999;
 }
